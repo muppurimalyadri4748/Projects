@@ -1,0 +1,16 @@
+[project]
+name = "project-01"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "graphviz>=0.21",
+    "matplotlib>=3.11.2",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "pytest>=9.2.0",
+    "torch>=2.15.0",
+]
